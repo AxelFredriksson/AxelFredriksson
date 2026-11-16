@@ -1,4 +1,4 @@
-# Hej, jag är Axel 👋
+# Hej!
 
 Jag studerar vid Linköpings universitet och bygger helst saker som löser verkliga problem, gärna med AI. Här är några av mina projekt.
 
